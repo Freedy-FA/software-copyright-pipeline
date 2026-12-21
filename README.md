@@ -6,6 +6,7 @@
 [![Agents](https://img.shields.io/badge/Agents-Claude%20Code%20%7C%20Codex%20%7C%20DeepSeek%20Harness-blue.svg)](#-支持的-agent)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![Version](https://img.shields.io/badge/version-3.1.0-orange.svg)](#)
+[![Release](https://img.shields.io/github/v/release/Freedy-FA/software-copyright-pipeline?color=orange&label=release)](https://github.com/Freedy-FA/software-copyright-pipeline/releases/latest)
 
 > 中文软件著作权（软著）全流程技能。把它装进 Claude Code、Codex 或 DeepSeek Harness，说一句“用软著流程做一个新项目”，agent 会**自动联网找当下最新的技术选题**并给你 5 个候选；**你只需确认选题**，之后它开发可运行的真软件、截图验收、生成全套申请材料、打包交付，还可以继续用浏览器帮你填官网登记表（停在需要你本人签字的签章页）。
 
@@ -114,7 +115,11 @@ python3 install.py --agent all
 1. 自动探测本机的 **Claude Code / Codex / DeepSeek Harness**，把技能复制到各自技能目录；
 2. 自动运行 `scripts/ensure_env.py`，**缺什么装什么**（见[环境自动配置](#环境自动配置)）。
 
-### 方式二：手动安装
+### 方式二：下载 Release 压缩包（不想用 git 时）
+
+到 [Releases](https://github.com/Freedy-FA/software-copyright-pipeline/releases/latest) 下载 `software-copyright-pipeline-v3.1.0.zip`，解压后进入目录运行 `install.ps1` / `install.sh` / `python install.py --agent all` 即可，和 clone 的安装效果相同。
+
+### 方式三：手动复制
 
 把整个仓库目录复制到对应技能目录即可（仓库根 = 技能根，`SKILL.md` 就在根目录）：
 
