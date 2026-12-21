@@ -10,6 +10,8 @@
 
 > 中文软件著作权（软著）全流程技能。把它装进 Claude Code、Codex 或 DeepSeek Harness，说一句“用软著流程做一个新项目”，agent 会**自动联网找当下最新的技术选题**并给你 5 个候选；**你只需确认选题**，之后它开发可运行的真软件、截图验收、生成全套申请材料、打包交付，还可以继续用浏览器帮你填官网登记表（停在需要你本人签字的签章页）。
 
+**关键词**：软著 · 软件著作权 · 软著申请 · 软著材料 · 软著生成 · 软著全流程 · 软著代码 · 软著操作手册 · 软著选题 · 软著自动开发 · 计算机软件著作权登记 · ruanzhu · softcopyright · software copyright skill · Claude Code Skill · Codex Skill · DeepSeek Harness Skill
+
 ---
 
 ## 目录
